@@ -1,3 +1,3 @@
 add YNAB info here
 
-ad a new page for sub catagorys
+ad a new page for sub categories
