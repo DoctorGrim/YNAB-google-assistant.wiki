@@ -1,3 +1,7 @@
-Welcome to the YNAB-google-assistant wiki!
+# YNAB to Google Assistant Integration Wiki
 
-add resources you find here searching through slack is a lot more difficult 
+## Resources
+[The Official YNAB API](https://api.youneedabudget.com/) <br/>
+[Raabe's Helpful React Fetching Repo](https://github.com/rraabe/YNAB-React-Fetching) <br/>
+[Google Assistant Codelabs](https://codelabs.developers.google.com/?cat=Assistant) <br/>
+[Google Actions Style Guide](https://developers.google.com/actions/design/) <br/>
